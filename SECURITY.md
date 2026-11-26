@@ -29,7 +29,8 @@
    - Returns `429 Too Many Requests` with `Retry-After` header
    - Prevents brute force attacks
 
-5. **Security Headers** (via middleware.ts)
+5. **Security Headers** (via `headers()` in next.config.mjs, applied to every
+   path including `/_next/static` and `public/` files; HSTS is added by Vercel)
 
    - `X-Frame-Options: DENY` - Prevents clickjacking
    - `X-Content-Type-Options: nosniff` - Prevents MIME sniffing
